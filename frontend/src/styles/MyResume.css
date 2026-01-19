@@ -1,0 +1,145 @@
+/* ============================= */
+/* Page Container */
+/* ============================= */
+.resumes-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* ============================= */
+/* Resume Card */
+/* ============================= */
+.resume-card {
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* ============================= */
+/* Text spacing */
+/* ============================= */
+.resume-card p {
+  margin: 6px 0;
+}
+
+/* ============================= */
+/* Shortlist Status */
+/* ============================= */
+.shortlisted {
+  color: green;
+  font-weight: bold;
+}
+
+.not-shortlisted {
+  color: red;
+  font-weight: bold;
+}
+
+/* ============================= */
+/* Buttons */
+/* ============================= */
+button {
+  margin-top: 8px;
+  padding: 6px 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+button:disabled {
+  background-color: #9bbcff;
+  cursor: not-allowed;
+}
+
+/* ============================= */
+/* Job Description Matching */
+/* ============================= */
+.jd-box {
+  margin-top: 12px;
+}
+
+/* ============================= */
+/* Textarea */
+/* ============================= */
+textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  resize: vertical;
+}
+
+/* ============================= */
+/* JD Match Result */
+/* ============================= */
+.match-result {
+  background: #eef6ff;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+/* ============================= */
+/* AI Feedback Box */
+/* ============================= */
+.ai-feedback {
+  background: #f4f8ff;
+  border-left: 4px solid #4a6cff;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 6px;
+  white-space: pre-wrap;
+  font-size: 14px;
+}
+
+.ai-title {
+  font-weight: bold;
+  color: #4a6cff;
+  margin-bottom: 6px;
+}
+
+/* ============================= */
+/* AI Loading Spinner */
+/* ============================= */
+.ai-loading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #4a6cff;
+}
+
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 3px solid #cfd8ff;
+  border-top: 3px solid #4a6cff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+/* ============================= */
+/* Spinner Animation */
+/* ============================= */
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
